@@ -1,0 +1,19 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated certificates and private keys
+certs/
+*.key
+*.crt
+*.pem
+
+# Virtual environments
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
